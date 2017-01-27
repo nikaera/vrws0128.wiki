@@ -1,0 +1,1 @@
+トップ & ボトム形式のステレオパノラマ画像（http://files.moo.jp/4120160710_ohki/wp-content/themes/zenro/assets/images/technology/tech_VR_3D_cg_2.jpg ）が左目と右目用カメラで出し分けて 360度 見れる処理を実装してみてください。
