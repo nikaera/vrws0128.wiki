@@ -1,0 +1,10 @@
+![](https://dl.dropboxusercontent.com/u/41137116/kadinche/separate.png)
+上記画像のようにシーンに画面を二分割して片方の画面を同じ画像を描画するようにしたい。
+どうすれば同じ画面を２枚出力出来るか。実装してみてください。
+<br>
+### ヒント
+Viewport Rectangle
+https://docs.unity3d.com/jp/current/Manual/class-Camera.html
+Unityのカメラには現在のカメラビューが描画される画面の一定の部分を定義する事ができます。
+これをよしなにすれば描画範囲を設定出来ることが出来ます。
+
